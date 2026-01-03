@@ -8,6 +8,9 @@ int main() {
   if(num%2==0){
     printf("Number is even\n");
   }
+  else if(num==0){
+    printf("Number is zero");
+  }
   else{
     printf("Number is odd\n");
   }
