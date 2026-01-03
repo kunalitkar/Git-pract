@@ -33,26 +33,6 @@ void addEmployee() {
     printf("\nEmployee added successfully!\n");
 }
 
-void displaySpecific() {
-    int id, i, found = 0;
-    printf("\nEnter Employee ID to search: ");
-    scanf("%d", &id);
-
-    for (i = 0; i < count; i++) {
-        if (emp[i].empID == id) {
-            found = 1;
-            printf("\n--- Employee Details ---\n");
-            printf("ID: %d\n", emp[i].empID);
-            printf("Name: %s\n", emp[i].name);
-            printf("Designation: %s\n", emp[i].designation);
-            printf("Department: %s\n", emp[i].department);
-            printf("Salary: %.2f\n", emp[i].salary);
-            break;
-        }
-    }
-    if (!found)
-        printf("\nEmployee not found!\n");
-}
 
 void displayAll() {
     if (count == 0) {
